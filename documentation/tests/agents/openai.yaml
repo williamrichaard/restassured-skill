@@ -1,0 +1,4 @@
+interface:
+  display_name: "Test Code Documentation"
+  short_description: "Documentar código de automação Rest Assured"
+  default_prompt: "Use $restassured-documentation-tests para adicionar documentação legível por humanos ao código de automação Rest Assured."

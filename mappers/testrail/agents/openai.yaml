@@ -1,0 +1,4 @@
+interface:
+  display_name: "Map TestRail IDs"
+  short_description: "Mapeia IDs do TestRail para casos de API locais"
+  default_prompt: "Use $restassured-mapper-testrail para mapear IDs do TestRail de volta para casos de teste de API locais."

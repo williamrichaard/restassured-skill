@@ -1,0 +1,4 @@
+interface:
+  display_name: "BDD Test Cases"
+  short_description: "Escrever cenários de API em Gherkin BDD"
+  default_prompt: "Use $restassured-documentation-bdd para documentar cenários de API em formato Gherkin."

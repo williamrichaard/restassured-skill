@@ -1,0 +1,4 @@
+interface:
+  display_name: "Report Bundle"
+  short_description: "Atualiza o pacote completo de relatórios Rest Assured e o portal HTML"
+  default_prompt: "Use $restassured-documentation-report-bundle para regenerar o portal de rastreabilidade, o portal de mismatch, o relatório de lacunas de cobertura, o relatório de força das asserções e, opcionalmente, o relatório de impacto de mudanças do OpenAPI para o módulo atual."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Bootstrap Rest Assured"
+  short_description: "Cria a estrutura de módulos de teste Rest Assured"
+  default_prompt: "Use $restassured-bootstrap para criar a estrutura ou retrofitar um módulo de teste Rest Assured."

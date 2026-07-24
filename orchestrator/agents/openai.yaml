@@ -1,0 +1,4 @@
+interface:
+  display_name: "Rest Assured Orchestrator"
+  short_description: "Roteia fluxos de trabalho de teste com Rest Assured"
+  default_prompt: "Use $restassured-orchestrator para rotear uma solicitação de teste com Rest Assured."

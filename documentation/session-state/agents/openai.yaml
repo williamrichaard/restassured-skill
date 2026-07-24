@@ -1,0 +1,4 @@
+interface:
+  display_name: "Session State"
+  short_description: "Persistir estado retomável do trabalho de API"
+  default_prompt: "Use $restassured-documentation-session-state para persistir um checkpoint retomável do trabalho de testes de API em andamento."

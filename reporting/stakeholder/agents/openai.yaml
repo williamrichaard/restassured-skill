@@ -1,0 +1,4 @@
+interface:
+  display_name: "Stakeholder Reporting"
+  short_description: "Resume resultados de API para stakeholders"
+  default_prompt: "Use $restassured-reporting-stakeholder para resumir os resultados dos testes de API para stakeholders."

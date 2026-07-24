@@ -1,0 +1,4 @@
+interface:
+  display_name: "Rest Assured Core"
+  short_description: "Implemente testes de API com Rest Assured"
+  default_prompt: "Use $restassured-core para implementar, refatorar ou depurar testes de API com Rest Assured."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Assertion Strength Report"
+  short_description: "Avalia a qualidade das asserções dos testes Rest Assured"
+  default_prompt: "Use $restassured-documentation-assertion-strength-report para avaliar a força dos testes Rest Assured atuais e apontar padrões de asserção fracos."

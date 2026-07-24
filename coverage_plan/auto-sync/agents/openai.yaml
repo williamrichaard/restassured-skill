@@ -1,0 +1,4 @@
+interface:
+  display_name: "Coverage Plan Auto-Sync"
+  short_description: "Sincronizar planos de cobertura e rastreabilidade"
+  default_prompt: "Use $restassured-coverage-plan-auto-sync para manter os planos de cobertura de API e a documentação sincronizados."

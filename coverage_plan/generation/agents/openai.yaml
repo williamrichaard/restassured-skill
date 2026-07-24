@@ -1,0 +1,4 @@
+interface:
+  display_name: "Coverage Plan Generation"
+  short_description: "Gerar planos de cobertura de cenários de API"
+  default_prompt: "Use $restassured-coverage-plan-generation para criar uma matriz de cobertura de testes de API a partir de entradas aprovadas."

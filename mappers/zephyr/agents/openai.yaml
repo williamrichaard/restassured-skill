@@ -1,0 +1,4 @@
+interface:
+  display_name: "Map Zephyr IDs"
+  short_description: "Mapeia IDs do Zephyr para casos de API locais"
+  default_prompt: "Use $restassured-mapper-zephyr para mapear IDs do Zephyr de volta para casos de teste de API locais."

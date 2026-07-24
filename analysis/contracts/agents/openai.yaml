@@ -1,0 +1,4 @@
+interface:
+  display_name: "REST Contract Analysis"
+  short_description: "Extrai testes de API a partir de especificações OpenAPI"
+  default_prompt: "Use $restassured-analysis-contracts para derivar cenários de API a partir de um contrato OpenAPI ou Swagger."

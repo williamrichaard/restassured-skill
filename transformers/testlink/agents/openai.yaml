@@ -1,0 +1,4 @@
+interface:
+  display_name: "Transform for TestLink"
+  short_description: "Exporta casos de API para o formato TestLink"
+  default_prompt: "Use $restassured-transformer-testlink para exportar casos de teste de API em um formato compatível com o TestLink."

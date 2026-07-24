@@ -1,0 +1,4 @@
+interface:
+  display_name: "VS Code + Codex Setup"
+  short_description: "Configura o VS Code para trabalhos com Rest Assured"
+  default_prompt: "Use $restassured-installer-vscode-codex para configurar o VS Code para testes de API com Rest Assured."

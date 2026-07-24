@@ -1,0 +1,4 @@
+interface:
+  display_name: "Report to TestLink"
+  short_description: "Publica resultados de API no TestLink"
+  default_prompt: "Use $restassured-reporter-testlink para publicar resultados de execução de API no TestLink."

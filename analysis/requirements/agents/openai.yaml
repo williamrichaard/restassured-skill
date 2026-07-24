@@ -1,0 +1,4 @@
+interface:
+  display_name: "Requirements Analysis"
+  short_description: "Extrai testes de API a partir de requisitos"
+  default_prompt: "Use $restassured-analysis-requirements para derivar comportamentos de API a partir de épicos, stories ou critérios de aceitação."

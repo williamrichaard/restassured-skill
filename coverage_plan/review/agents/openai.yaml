@@ -1,0 +1,4 @@
+interface:
+  display_name: "Coverage Plan Review"
+  short_description: "Revisar e aprovar planos de cobertura de API"
+  default_prompt: "Use $restassured-coverage-plan-review para apresentar um plano de cobertura de API para aprovação."

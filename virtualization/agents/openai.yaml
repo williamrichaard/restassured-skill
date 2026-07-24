@@ -1,0 +1,4 @@
+interface:
+  display_name: "Service Virtualization"
+  short_description: "Cria stubs de APIs downstream com o WireMock"
+  default_prompt: "Use $restassured-virtualization para criar stubs de serviços downstream e condições de falha."

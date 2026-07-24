@@ -1,0 +1,4 @@
+interface:
+  display_name: "Traceability Report"
+  short_description: "Mapeia endpoints para testes Rest Assured e artefatos de documentação"
+  default_prompt: "Use $restassured-documentation-traceability-report para mapear endpoints e operações de API para linhas de cobertura, testes Rest Assured e referências de documentação como casos BDD, TDD ou texto simples."

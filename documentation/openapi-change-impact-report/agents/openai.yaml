@@ -1,0 +1,4 @@
+interface:
+  display_name: "OpenAPI Change Impact"
+  short_description: "Compara dois contratos de API e mapeia as mudanças para os testes"
+  default_prompt: "Use $restassured-documentation-openapi-change-impact-report para comparar dois contratos OpenAPI ou Swagger e mapear o impacto de volta para a cobertura Rest Assured atual."

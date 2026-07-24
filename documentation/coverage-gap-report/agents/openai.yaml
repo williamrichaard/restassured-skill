@@ -1,0 +1,4 @@
+interface:
+  display_name: "Coverage Gap Report"
+  short_description: "Destaca cobertura de API não coberta, parcial ou apenas por desvio"
+  default_prompt: "Use $restassured-documentation-coverage-gap-report para resumir as maiores lacunas de cobertura de API a partir dos artefatos atuais de rastreabilidade e divergência."

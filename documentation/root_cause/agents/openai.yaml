@@ -1,0 +1,4 @@
+interface:
+  display_name: "Root Cause Analysis"
+  short_description: "Explica execuções de testes Rest Assured com falha"
+  default_prompt: "Use $restassured-documentation-root-cause para analisar e explicar uma execução de teste Rest Assured com falha."

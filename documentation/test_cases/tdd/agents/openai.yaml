@@ -1,0 +1,4 @@
+interface:
+  display_name: "TDD Test Cases"
+  short_description: "Escrever casos de API em formato TDD estruturado"
+  default_prompt: "Use $restassured-documentation-tdd para documentar casos de teste de API em formato TDD."

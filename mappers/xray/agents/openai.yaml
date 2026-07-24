@@ -1,0 +1,4 @@
+interface:
+  display_name: "Map Xray IDs"
+  short_description: "Mapeia IDs do Xray para casos de API locais"
+  default_prompt: "Use $restassured-mapper-xray para mapear chaves de issue do Xray de volta para casos de teste de API locais."

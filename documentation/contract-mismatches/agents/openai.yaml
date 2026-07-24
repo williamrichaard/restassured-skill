@@ -1,0 +1,4 @@
+interface:
+  display_name: "Contract Mismatches"
+  short_description: "Documenta o desvio de contrato de API frente ao comportamento em runtime"
+  default_prompt: "Use $restassured-documentation-contract-mismatches para documentar diferenças entre o contrato da API e o comportamento observado em runtime."

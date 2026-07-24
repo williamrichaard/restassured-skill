@@ -1,0 +1,4 @@
+interface:
+  display_name: "Rest Assured CI"
+  short_description: "Configurar pipelines de CI do Rest Assured"
+  default_prompt: "Use $restassured-ci para configurar ou solucionar problemas de execução de testes Rest Assured em CI."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Transform for TestRail"
+  short_description: "Exporta casos de API para o formato TestRail"
+  default_prompt: "Use $restassured-transformer-testrail para exportar casos de teste de API em um formato compatível com o TestRail."

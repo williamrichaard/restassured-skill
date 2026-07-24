@@ -1,0 +1,4 @@
+interface:
+  display_name: "Rest Assured Skill"
+  short_description: "Família de skills de teste de API com Rest Assured"
+  default_prompt: "Use $restassured-skill para rotear ou concluir uma tarefa de teste de API com Rest Assured."

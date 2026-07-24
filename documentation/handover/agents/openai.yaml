@@ -1,0 +1,4 @@
+interface:
+  display_name: "Testing Handover"
+  short_description: "Resume o trabalho de testes e os riscos em aberto"
+  default_prompt: "Use $restassured-documentation-handover para produzir um handover conciso do trabalho de testes Rest Assured."

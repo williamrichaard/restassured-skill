@@ -1,0 +1,4 @@
+interface:
+  display_name: "IntelliJ + Junie Setup"
+  short_description: "Configura o IntelliJ para trabalhos com Rest Assured"
+  default_prompt: "Use $restassured-installer-intellij-junie para configurar o IntelliJ para testes de API com Rest Assured."

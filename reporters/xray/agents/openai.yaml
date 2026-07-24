@@ -1,0 +1,4 @@
+interface:
+  display_name: "Report to Xray"
+  short_description: "Publica resultados de API no Xray"
+  default_prompt: "Use $restassured-reporter-xray para publicar resultados de execução de API no Xray."

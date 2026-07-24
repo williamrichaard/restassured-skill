@@ -1,0 +1,4 @@
+interface:
+  display_name: "Documentation Sync"
+  short_description: "Mantém a documentação narrativa da API alinhada aos testes e à rastreabilidade"
+  default_prompt: "Use $restassured-documentation-sync para auditar e corrigir o desvio de documentação narrativa em documentação de teste de API em BDD, TDD, texto simples ou mista."

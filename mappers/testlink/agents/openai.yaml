@@ -1,0 +1,4 @@
+interface:
+  display_name: "Map TestLink IDs"
+  short_description: "Mapeia IDs do TestLink para casos de API locais"
+  default_prompt: "Use $restassured-mapper-testlink para mapear IDs do TestLink de volta para casos de teste de API locais."
